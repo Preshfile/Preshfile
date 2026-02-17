@@ -2,7 +2,7 @@
 <h3 align="center">AI Systems & Infrastructure Engineer | Distributed Systems | Scalable ML Platforms</h3>
 
 <p align="center">
-Building resilient infrastructure for intelligent systems — from data pipelines to high-performance model serving.
+Building resilient infrastructure for intelligent systems from data pipelines to high-performance model serving.
 </p>
 
 ---

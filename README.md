@@ -1,59 +1,58 @@
 <h1 align="center">Hi 👋, I'm Precious Ifenofor</h1>
-<h3 align="center">AI Systems & Infrastructure Engineer | Distributed Systems | Scalable ML Platforms</h3>
+<h3 align="center">Backend Engineer | Distributed Systems | Infrastructure for Intelligent Systems</h3>
 
 <p align="center">
-Building resilient infrastructure for intelligent systems from data pipelines to high-performance model serving.
+I design and build scalable backend systems with a focus on distributed architecture, performance, and reliability. 
+Currently deepening my expertise in systems design and infrastructure that powers intelligent applications.
 </p>
 
 ---
 
 ## 🧠 Engineering Focus
 
-I design and build scalable backend systems that power AI applications, including:
+My foundation is in backend engineering, where I’ve built high-performance APIs and scalable web systems using clean architecture principles.
 
-- Distributed data processing pipelines  
-- AI training & experiment infrastructure  
-- High-performance model serving systems  
+Today, my work centers around strengthening my systems expertise through projects focused on:
+
+- Distributed task processing systems  
+- Async & high-concurrency backend services  
+- Data-intensive backend infrastructure  
 - Workflow orchestration engines  
-- Fault-tolerant backend architectures  
+- Reliability & performance engineering  
 
-I care deeply about:
-- reliability engineering
-- performance optimization
-- system scalability
-- clean architecture
-- infrastructure for multilingual AI systems
+I am intentionally moving toward infrastructure that supports intelligent systems — starting from solid backend and distributed systems fundamentals.
 
 ---
 
 ## 🚀 Current Direction
 
-Transitioning from full-stack engineering into **AI Systems & Infrastructure Engineering**, with active focus on:
+Transitioning deeper into **AI Systems & Infrastructure Engineering**, with active focus on:
 
-- Advanced Python for backend & systems design  
+- Advanced Python for systems design  
 - Async architectures using FastAPI  
-- Distributed task processing systems  
+- Distributed worker & queue systems  
 - DAG-based workflow orchestration  
-- AI experiment tracking backends  
-- Inference batching & optimization systems  
+- Backend support systems for ML experimentation  
+- Observability, failure recovery & scaling patterns  
+
+This transition is project-driven and publicly documented in my repositories.
 
 ---
 
 ## 🛠️ Core Technical Stack
 
 ### Systems & Backend
-- Python (Asyncio, FastAPI, concurrency, performance profiling)
+- Python (Asyncio, FastAPI, concurrency)
 - SQL (PostgreSQL, MySQL)
-- System design principles
-- RESTful API architecture
+- RESTful API design
 - Background workers & task queues
+- System design fundamentals
 
-### Data & AI Infrastructure
-- Pandas / NumPy
-- Streaming data processing
-- Dataset versioning concepts
-- Experiment tracking architecture
-- Model serving systems
+### Infrastructure & Data-Oriented Systems
+- Streaming & ingestion architectures
+- Dataset handling concepts
+- Experiment tracking backend design (learning phase)
+- Model-serving backend patterns (in progress)
 
 ### Prior Engineering Experience
 - C#, ASP.NET Core
@@ -67,35 +66,35 @@ Transitioning from full-stack engineering into **AI Systems & Infrastructure Eng
 ## 🏗️ Active Infrastructure Projects
 
 🔹 **Distributed Job Scheduler (Python)**  
-Priority-queue based task execution engine with retry logic and worker pools.
+Task execution engine with retry logic, prioritization, and worker pools.
 
 🔹 **Async Data Ingestion API**  
-High-concurrency ingestion service with backoff, structured logging, and health checks.
+High-concurrency ingestion service with structured logging and health monitoring.
 
 🔹 **Workflow Orchestration Engine**  
-DAG-based execution system with dependency resolution and failure recovery.
+DAG-based execution engine with dependency resolution and failure recovery.
 
-🔹 **AI Inference Server**  
-Async model-serving backend with request batching and caching.
+🔹 **Inference Backend Prototype**  
+Exploring async request batching, caching strategies, and performance tuning.
 
-(Repositories being actively developed.)
+(Repositories are actively evolving and used to explore systems tradeoffs.)
 
 ---
 
 ## 📐 Engineering Principles
 
-- Design for scale from day one  
-- Separate business logic from infrastructure  
+- Design for scale from first principles  
+- Separate business logic from infrastructure concerns  
 - Build observable systems (metrics, logging, tracing)  
 - Embrace failure and design for recovery  
-- Optimize only after measurement  
+- Measure before optimizing  
 
 ---
 
 ## 🌍 Long-Term Mission
 
-Building intelligent infrastructure and multilingual AI systems,  
-including scalable platforms for large-scale African language technologies.
+Building resilient infrastructure for intelligent systems,  
+with long-term interest in scalable platforms for African language technologies.
 
 ---
 
@@ -103,7 +102,7 @@ including scalable platforms for large-scale African language technologies.
 
 - LinkedIn: https://linkedin.com/in/precious-oranye  
 - Twitter: https://twitter.com/preshfile  
-- Medium (Engineering notes & system design writing): https://medium.com/@precious.i.oranye  
+- Medium: https://medium.com/@precious.i.oranye  
 - Email: preciousifenofor@gmail.com  
 
 ---

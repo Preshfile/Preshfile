@@ -11,7 +11,7 @@ behind scalable, data-intensive, and intelligent applications.
 </p>
 
 <p align="center">
-<a href="www.linkedin.com/in/preciousoranye">LinkedIn</a> •
+<a href="https://www.linkedin.com/in/preciousoranye/">LinkedIn</a> •
 <a href="https://medium.com/@precious.i.oranye">Medium</a> •
 <a href="mailto:preciousifenofor@gmail.com">Email</a>
 </p>

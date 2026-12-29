@@ -1,115 +1,204 @@
+
 <h1 align="center">Hi 👋, I'm Precious Ifenofor</h1>
-<h3 align="center">Backend Engineer | Distributed Systems | Infrastructure for Intelligent Systems</h3>
+
+<h3 align="center">
+Backend Software Engineer | C#/.NET | Distributed Systems | Scalable Backend Infrastructure
+</h3>
 
 <p align="center">
-I design and build scalable backend systems with a focus on distributed architecture, performance, and reliability. 
-Currently deepening my expertise in systems design and infrastructure that powers intelligent applications.
+Building reliable backend systems and exploring the engineering principles
+behind scalable, data-intensive, and intelligent applications.
 </p>
+
+<p align="center">
+<a href="https://linkedin.com/in/precious-oranye">LinkedIn</a> •
+<a href="https://medium.com/@precious.i.oranye">Medium</a> •
+<a href="mailto:preciousifenofor@gmail.com">Email</a>
+</p>
+
+---
+
+## 👩‍💻 About Me
+
+I am a Backend Software Engineer with a foundation in C#, .NET,
+ASP.NET Core, API development, database technologies, and full-stack
+application engineering.
+
+My engineering focus is expanding beyond conventional CRUD applications
+into backend architecture, concurrency, asynchronous processing,
+distributed systems, and infrastructure for intelligent applications.
+
+I believe strong backend engineering requires more than framework
+knowledge. It requires understanding how systems behave under load,
+how failures propagate, how data consistency is maintained, and how
+software can be designed for reliability, security, and maintainability.
+
+I am developing a progressive engineering portfolio through practical
+systems, architecture documentation, implementation experiments,
+testing, and performance analysis.
+
+Beyond engineering, I am the founder of Bigstrut, a technology ecosystem
+focused on connecting digital skills, devices, practical experience,
+and income opportunities.
 
 ---
 
 ## 🧠 Engineering Focus
 
-My foundation is in backend engineering, where I’ve built high-performance APIs and scalable web systems using clean architecture principles.
-
-Today, my work centers around strengthening my systems expertise through projects focused on:
-
-- Distributed task processing systems  
-- Async & high-concurrency backend services  
-- Data-intensive backend infrastructure  
-- Workflow orchestration engines  
-- Reliability & performance engineering  
-
-I am intentionally moving toward infrastructure that supports intelligent systems — starting from solid backend and distributed systems fundamentals.
+- Backend architecture and maintainable software design
+- API engineering, authentication, and authorization
+- Concurrency and asynchronous processing
+- Data-intensive systems and database performance
+- Distributed task processing and worker coordination
+- Workflow orchestration and dependency management
+- Fault tolerance, retries, and failure recovery
+- Observability, performance profiling, and reliability
+- Cloud infrastructure and production deployment
 
 ---
 
-## 🚀 Current Direction
+## 🛠️ Technical Stack
 
-Transitioning deeper into **AI Systems & Infrastructure Engineering**, with active focus on:
+### Backend & Programming
 
-- Advanced Python for systems design  
-- Async architectures using FastAPI  
-- Distributed worker & queue systems  
-- DAG-based workflow orchestration  
-- Backend support systems for ML experimentation  
-- Observability, failure recovery & scaling patterns  
+- C#
+- .NET / ASP.NET Core
+- Python
+- FastAPI
+- Node.js / Express
+- REST API design
+- Object-oriented programming
+- Clean architecture principles
 
-This transition is project-driven and publicly documented in my repositories.
+### Databases & Data Systems
+
+- PostgreSQL
+- MySQL
+- MongoDB
+- SQL and relational data modeling
+- Transactions, indexing, and query optimization
+
+### Frontend
+
+- Angular
+- React
+- Blazor
+- JavaScript
+- HTML5 / CSS3
+
+### Engineering & Infrastructure
+
+- Git and version control
+- Automated testing
+- Docker
+- CI/CD fundamentals
+- Structured logging and application monitoring
+- System design and technical documentation
 
 ---
 
-## 🛠️ Core Technical Stack
+## 🏗️ Engineering Projects
 
-### Systems & Backend
-- Python (Asyncio, FastAPI, concurrency)
-- SQL (PostgreSQL, MySQL)
-- RESTful API design
-- Background workers & task queues
-- System design fundamentals
+My portfolio is evolving through progressively more advanced backend
+systems, with an emphasis on implementation, testing, and architectural
+reasoning.
 
-### Infrastructure & Data-Oriented Systems
-- Streaming & ingestion architectures
-- Dataset handling concepts
-- Experiment tracking backend design (learning phase)
-- Model-serving backend patterns (in progress)
+### Bigstrut Enterprise Platform
 
-### Prior Engineering Experience
-- C#, ASP.NET Core
-- Node.js, Express
-- React, Angular
-- MongoDB, PostgreSQL
-- Clean architecture & scalable web systems
+An evolving enterprise application designed around modular business
+capabilities, secure APIs, structured data, and maintainable backend
+architecture.
 
----
+Engineering focus:
 
-## 🏗️ Active Infrastructure Projects
+- Requirements engineering and domain modeling
+- Modular backend design
+- ASP.NET Core API architecture
+- Database design and data integrity
+- Authentication and authorization
+- Security and deployment strategy
 
-🔹 **Distributed Job Scheduler (Python)**  
-Task execution engine with retry logic, prioritization, and worker pools.
+### Distributed Job Scheduler
 
-🔹 **Async Data Ingestion API**  
-High-concurrency ingestion service with structured logging and health monitoring.
+A systems project exploring reliable task execution and worker
+coordination.
 
-🔹 **Workflow Orchestration Engine**  
-DAG-based execution engine with dependency resolution and failure recovery.
+Engineering focus:
 
-🔹 **Inference Backend Prototype**  
-Exploring async request batching, caching strategies, and performance tuning.
+- Task lifecycle management
+- Priority scheduling
+- Worker pools
+- Retry policies
+- Failure handling
+- Execution state persistence
 
-(Repositories are actively evolving and used to explore systems tradeoffs.)
+### Async Data Ingestion API
+
+A backend service exploring concurrent data ingestion and asynchronous
+processing.
+
+Engineering focus:
+
+- Async request handling
+- Data validation
+- Background processing
+- Structured logging
+- Throughput and latency measurement
+
+### Workflow Orchestration Engine
+
+A project exploring dependency-driven task execution and workflow
+management.
+
+Engineering focus:
+
+- Directed acyclic graph (DAG) execution
+- Task dependency resolution
+- Workflow state management
+- Failure recovery
+- Execution observability
+
+Project status, implementation details, and technical decisions are
+documented in the corresponding repositories.
 
 ---
 
 ## 📐 Engineering Principles
 
-- Design for scale from first principles  
-- Separate business logic from infrastructure concerns  
-- Build observable systems (metrics, logging, tracing)  
-- Embrace failure and design for recovery  
-- Measure before optimizing  
+- Understand the problem before choosing the architecture.
+- Prefer simplicity until complexity is justified.
+- Separate business logic from infrastructure concerns.
+- Design for security and correctness from the beginning.
+- Treat failure as an expected part of system behavior.
+- Measure performance before optimizing.
+- Test assumptions and document architectural decisions.
+- Build systems that can evolve without becoming difficult to maintain.
 
 ---
 
-## 🌍 Long-Term Mission
+## 🌍 Long-Term Direction
 
-Building resilient infrastructure for intelligent systems,  
-with long-term interest in scalable platforms for African language technologies.
+Building resilient backend infrastructure for scalable and intelligent
+applications.
 
----
-
-## 📫 Connect With Me
-
-- LinkedIn: https://linkedin.com/in/precious-oranye  
-- Twitter: https://twitter.com/preshfile  
-- Medium: https://medium.com/@precious.i.oranye  
-- Email: preciousifenofor@gmail.com  
+My long-term interests include distributed computing, AI infrastructure,
+data-intensive systems, and platforms that expand access to technology
+across emerging markets.
 
 ---
 
-## 📊 GitHub Stats
+## 🤝 Connect
+
+- LinkedIn: https://linkedin.com/in/precious-oranye
+- Medium: https://medium.com/@precious.i.oranye
+- Twitter: https://twitter.com/preshfile
+- Email: preciousifenofor@gmail.com
+
+---
+
+## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=preshfile&show_icons=true&theme=radical" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=preshfile&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api?username=preshfile&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=preshfile&theme=transparent&hide_border=true" alt="GitHub Streak" />
 </p>
